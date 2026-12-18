@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="togethr-bg" x1="8" y1="6" x2="58" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#191F30" />
+      <stop offset="100%" stop-color="#0B0D14" />
+    </linearGradient>
+    <linearGradient id="togethr-grad" x1="12" y1="14" x2="52" y2="50" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8B5CF6" />
+      <stop offset="100%" stop-color="#6366F1" />
+    </linearGradient>
+    <linearGradient id="togethr-soft" x1="20" y1="18" x2="46" y2="46" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#C4B5FD" />
+      <stop offset="100%" stop-color="#818CF8" />
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#togethr-bg)" stroke="rgba(255,255,255,0.08)" stroke-width="1.5" />
+  <circle cx="25" cy="32" r="13" stroke="url(#togethr-grad)" stroke-width="4.5" />
+  <circle cx="39" cy="32" r="13" stroke="url(#togethr-soft)" stroke-width="4.5" stroke-opacity="0.9" />
+  <path d="M30.5 26.5L38 32L30.5 37.5V26.5Z" fill="#FFFFFF" />
+</svg>
